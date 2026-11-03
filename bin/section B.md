@@ -33,7 +33,7 @@
 		
 		
 		
-		9. no , because private methods only access in the same class only 
+		9. no ,because private methods only access in the same class only 
 		
 		
 		
