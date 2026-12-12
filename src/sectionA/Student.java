@@ -40,6 +40,8 @@ package sectionA;
 		System.out.println(S.getName());
 		System.out.println(S.getAge());
 		System.out.println(S.getMarks());
+		
+		
 	}
 	
 
