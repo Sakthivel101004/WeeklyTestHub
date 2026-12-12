@@ -2,9 +2,9 @@ package sectionA;
 
 public class Implementsone extends Abstract {
 	
-	private String name;
-	private double balance;
-	private int pin;
+	 String name;
+	 double balance;
+	 int pin;
 	
 	
 
